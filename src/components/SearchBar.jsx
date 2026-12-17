@@ -13,8 +13,7 @@ function SearchBar() {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedActivity, setSelectedActivity] = useState("");
   const [filters, setFilters] = useState({});
-  const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
-  const { sendMessage, isLoading, error } = useGemini(apiKey);
+  const { sendMessage, isLoading, error } = useGemini();
   const { setCoordinates, setPlaces } = useGlobe();
 
   /**
